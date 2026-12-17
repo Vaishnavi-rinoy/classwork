@@ -1,5 +1,3 @@
-#include<stdio.h>
-
 int add(int,int,int);
 float divide(int);
 
@@ -31,3 +29,4 @@ float divide(int q)
 {
       return q/3.0;
 }
+
